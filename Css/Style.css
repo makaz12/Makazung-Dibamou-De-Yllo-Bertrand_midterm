@@ -1,3 +1,35 @@
+/* --------------------------------- TABLE OF CONTENT ---------------------------
+    1. Font
+    # Reset
+    #Style
+    2. Section Styling 
+        2.1 main container for the Index page
+        2.2 Section for the Index page
+        2.3 Main for all the pages
+        2.4 Section for all the pages
+        2.5 All Sections after the h1 heading in the Index page
+        2.6 Navigation menu between the pages
+        2.7 Navigation List
+        2.8 All lists
+    3. Typography
+        3.1 All h1 headers
+        3.2 h1 header found in Index page
+        3.3 All h2 headers
+        3.4 Emphasis and srong tags in About me page
+    4. Link styling
+    5. Images
+        5.1 Image in Index page
+        5.2 Other images
+    6. Footer
+*/ 
+
+/* 1. Font*/
+@font-face {
+  font-family: 'Quintessential';
+  src: url("../Quintessential_Font/Quintessential-Regular.ttf"); format:('truetype');
+}
+
+/* Reset */
 html, body, div, span, applet, object, iframe,
 h1, h2, h3, h4, h5, h6, p, blockquote, pre,
 a, abbr, acronym, address, big, cite, code,
@@ -44,21 +76,28 @@ border-spacing: 0;
 
 /* Style */
 
+/* 2. Section Styling */
+
+/* 2.1 main container for the Index page */
+
 body>main:nth-child(3){
      display: flex;
    flex-direction: row;
 }
+
+/* 2.2 Section for the Index page */
 
 body>main:nth-child(3)>section{
     width: 60%;       
     margin: 0 auto; 
 }
 
+/* 2.3 Main for all the pages */
+
 main{
-   
+    background: linear-gradient(to bottom, #ff7e5f, #feb47b);
     width: 900px;
     margin: 0 auto;
-    background-color: #8d8888;
 }
 
 main::after {
@@ -67,50 +106,32 @@ main::after {
   clear: both;
 }
 
+/* 2.4 Section for all the pages */
+
 section{
    margin-bottom: 2.7em;
    
     padding: 2%;
 }
 
+/* 2.5 All Sections after the h1 heading in the Index page */
+
 h1~section{
     float: left;
      margin: 0 5% 5% 0.7%;
 }
 
+/* 2.6 Navigation menu between the pages */
 
 nav{
-    text-decoration-thickness: ;
     text-align: center;
     width: 980px;
     margin: 1% auto 1%;
-    border: 3px solid #0000;
+    border: 3px solid black;
      background-color: rgb(0, 0, 0);
 }
 
-h1 {
-  font-size: 2em;     
-  font-weight: bold;
-  color: #ffff;     
-  margin-bottom: 0.4em;
-}
-
-nav+h1{
-    color: #000000;
-    text-align: center;
-}
-
-h2 {
-  font-size: 1.5em;
-  font-weight: bold;
-  color: #ffff;
-  margin-top: 1em;
-  margin-bottom: 0.4em;
-  background-color: #000000;
-  
-}
-
-
+/* 2.7 Navigation List */
 
 nav * li{
     display: inline-block;
@@ -119,10 +140,54 @@ nav * li{
     text-decoration: underline
 }
 
+/* 2.8 All lists */
+
 li{
      margin: 0 2% 0 2%;
     text-decoration: none;
 }
+
+/* 3. Typography */
+
+/* 3.1 All h1 headers */
+
+h1 {
+    font-family: 'Quintessential', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    padding-top: 1%;
+  font-size: 2em;     
+  font-weight: bold;
+  color: #ffff;     
+  margin-bottom: 0.4em;
+}
+
+/* 3.2 h1 header found in Index page */
+
+nav+h1{
+    color: #000000;
+    text-align: center;
+}
+
+/* 3.3 All h2 headers */
+
+h2 {
+    font-family: 'Quintessential', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1.5em;
+  font-weight: bold;
+  color: white;
+  margin-top: 1em;
+  margin-bottom: 0.4em;
+  background-color: #000000;
+  
+}
+
+/* 3.4 Emphasis and srong tags in About me page */
+em, strong{
+     font-family: "Truculenta",arial, sans-serif;
+     font-weight: bold;
+}
+
+/* 4. Link styling */
 
 a:link{
     color: #f0f8ff;
@@ -143,12 +208,18 @@ a:active{
     font-weight: bolder;
 }
 
+/* 5. Images */
+
+/* 5.1 Image in Index page */
+
 img[alt="A photo of myself"]{
     width: 27%;
     height: 22em;
     float: right;
     margin-right: 0;
 }
+
+/* 5.2 Other images */
 
 img{
     width: 12%;
@@ -157,6 +228,8 @@ img{
     background-color: #222;
     margin-right: 1%;
 }
+
+/* 6. Footer */
 
 footer {
   text-align: center;
