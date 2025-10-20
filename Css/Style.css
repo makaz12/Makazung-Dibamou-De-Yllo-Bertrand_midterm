@@ -168,6 +168,10 @@ nav+h1{
     text-align: center;
 }
 
+h2+p{
+    clear: both;
+}
+
 /* 3.3 All h2 headers */
 
 h2 {
